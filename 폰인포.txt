@@ -1,0 +1,102 @@
+export default function Home() {
+  return (
+    <main className="min-h-screen bg-gradient-to-b from-gray-900 to-black text-white">
+      {/* Header */}
+      <header className="flex items-center justify-between px-8 py-6">
+        <h1 className="text-3xl font-bold text-green-400">
+          FitLink
+        </h1>
+
+        <nav className="hidden md:flex gap-8">
+          <a href="#" className="hover:text-green-400">
+            헬스장
+          </a>
+          <a href="#" className="hover:text-green-400">
+            트레이너
+          </a>
+          <a href="#" className="hover:text-green-400">
+            커뮤니티
+          </a>
+          <a href="#" className="hover:text-green-400">
+            쇼핑몰
+          </a>
+        </nav>
+      </header>
+
+      {/* Hero */}
+      <section className="flex flex-col items-center justify-center px-6 text-center py-24">
+
+        <h2 className="text-5xl md:text-7xl font-extrabold mb-6">
+          대한민국 운동 플랫폼
+        </h2>
+
+        <p className="text-xl text-gray-300 max-w-2xl mb-10">
+          전국 헬스장 검색, 트레이너 찾기, PT 상담,
+          운동 커뮤니티, 쇼핑몰까지
+          하나의 플랫폼에서 이용하세요.
+        </p>
+
+        <div className="flex flex-col md:flex-row gap-5">
+
+          <button className="bg-green-500 hover:bg-green-600 px-8 py-4 rounded-xl text-lg font-bold transition">
+            🏋️ 헬스장 찾기
+          </button>
+
+          <button className="bg-blue-500 hover:bg-blue-600 px-8 py-4 rounded-xl text-lg font-bold transition">
+            💪 트레이너 찾기
+          </button>
+
+          <button className="bg-white text-black hover:bg-gray-200 px-8 py-4 rounded-xl text-lg font-bold transition">
+            회원가입
+          </button>
+
+        </div>
+
+      </section>
+
+      {/* Features */}
+
+      <section className="grid md:grid-cols-3 gap-8 px-8 pb-20">
+
+        <div className="bg-gray-800 rounded-2xl p-8">
+          <h3 className="text-2xl font-bold mb-4">
+            헬스장 검색
+          </h3>
+
+          <p className="text-gray-300">
+            지역별 헬스장 정보와 가격,
+            시설, 후기까지 확인하세요.
+          </p>
+        </div>
+
+        <div className="bg-gray-800 rounded-2xl p-8">
+          <h3 className="text-2xl font-bold mb-4">
+            트레이너 프로필
+          </h3>
+
+          <p className="text-gray-300">
+            자격증, 경력, 후기,
+            전문 분야를 비교하고 상담하세요.
+          </p>
+        </div>
+
+        <div className="bg-gray-800 rounded-2xl p-8">
+          <h3 className="text-2xl font-bold mb-4">
+            운동 커뮤니티
+          </h3>
+
+          <p className="text-gray-300">
+            운동 루틴, 식단,
+            정보 공유가 가능합니다.
+          </p>
+        </div>
+
+      </section>
+
+      <footer className="border-t border-gray-800 py-8 text-center text-gray-400">
+        © 2026 FitLink. All rights reserved.
+      </footer>
+
+    </main>
+  );
+}

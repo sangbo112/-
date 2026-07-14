@@ -1,0 +1,24 @@
+fitlink/
+
+app/
+ ├── page.tsx
+ ├── layout.tsx
+ ├── globals.css
+ ├── gyms/
+ ├── trainers/
+ ├── login/
+ ├── signup/
+ ├── community/
+ ├── shop/
+
+components/
+ ├── Navbar.tsx
+ ├── Hero.tsx
+ ├── GymCard.tsx
+ ├── TrainerCard.tsx
+ ├── Footer.tsx
+
+lib/
+ ├── supabase.ts
+
+public/
